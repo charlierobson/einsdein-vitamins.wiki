@@ -46,11 +46,11 @@ Standard DOS images hard-wire the boot drive to be drive 0:, and to get around t
 
 Note: at present things go horribly wrong (though nothing fatal) if the DOS file is not present, or badly formatted/corrupt. I’m working on this :D See appendix 0 for further details. 
 
-### Tricks 
+### Tricks
 
 Holding the ‘Graph’ key whilst booting will temporarily disable the interface. This is useful if, for example, you wish to boot a floppy. 
 
-### XTALDOS 2.50 
+### XTALDOS 2.50
 
 The last version of XTALDOS was 2.05. The source code for this was made available and a number of changes have been made to transparently integrate the file storage of the SD card into normal usage. This is known as XTALDOS250. 
 
@@ -58,7 +58,7 @@ If an unknown command is typed at the command prompt then XTALDOS250 (XDOS) will
 
 Additional command programs are supplied which allow file and folder manipulation on the SD card, as well as disk image creation and the movement of files between DOS volumes and the SD card. The Z80 source for the commands is available. 
 
-## COMMAND REFERENCE 
+## COMMAND REFERENCE
 
 **LS / CAT** 
 
