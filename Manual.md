@@ -28,7 +28,7 @@ Power up the machine again and check that everything looks normal. The blue and 
 
 einSDein requires a FAT formatted SD card. Files should be named according to the older style DOS 8.3 scheme. This is to ensure compatibility with XTALDOS. Long file names will show up in file listings but may not be accessible. 
 
-### Virtual drives. 
+### Virtual drives.
 
 Two additional virtual disk drives are made available, 2: and 3:. These drives are usable from any DOS program and behave just as a standard 3” 40 track SS floppy drive would. Disk images using the de-facto standard ‘Extended DSK’ format may be mounted and treated as a normal disk. Image files should be 211K, indicating they are of the correct format. They may be placed in the root directory of the card or indeed any other sub-directory of your choice. 
 
