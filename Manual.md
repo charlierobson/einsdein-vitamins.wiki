@@ -237,8 +237,8 @@ DOSIMG is the name of the file containing a DOS image, essentially the first two
 
 FLAGS only has 2 active bits at the moment and only one of these is of use to end users: 
 
-BIT .. FUNCTION 
-7 controls whether einSDein boots automatically 
+BIT .. FUNCTION  
+7 controls whether einSDein boots automatically  
 6 enables serial debugging [likely to change]
 
  
