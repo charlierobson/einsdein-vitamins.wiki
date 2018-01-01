@@ -73,7 +73,7 @@ It is easy to get confused with the built-in DIR command, which shows the conten
 
 **MOUNT** 
 
-**MOUNT [n] [([dir]/)file]** 
+MOUNT [n] [([dir]/)file]
 
 Mount a DSK formatted image [file] as drive [n]. If the mount succeeds then config.ini is updated with the new image filename so that it will be automatically mounted at next boot. 
 
@@ -81,7 +81,7 @@ Mount a DSK formatted image [file] as drive [n]. If the mount succeeds then conf
 
 **CD** 
 
-**CD [dir]** 
+CD [dir]
 
 Changes the current working directory of the SD card. einSDein uses the *nix standard forward slash as a subfolder separator. Commonly understood relative path specifications are available such as: 
 
@@ -92,44 +92,44 @@ CD /aa
 
 **MD**
 
-**MD [dir]**
+MD [dir]
 
 Creates a sub-folder [dir] in the current working folder of the SD card. 
 
 **DEL** 
 
-**DEL [file]** 
+DEL [file]
 
 Deletes a file from the SD card’s file system. 
 
 
 **CP** 
 
-**CP [source] [dest]**
+CP [source] [dest]
 
 Duplicates a file on the SD card.
 
 **RN**
 
-**RN [old] [new]**
+RN [old] [new]
 
 Renames a file on the SD card.
 
 **GET**
 
-**GET [file]**
+GET [file]
 
 Copies a file from the SD card to the currently selected floppy drive. 
 
 **PUT** 
 
-**PUT [file]** 
+PUT [file]
 
 Copies a file from the currently selected floppy drive to the SD card. 
 
 **RIP** 
 
-**RIP [file]** 
+RIP [file]
 
 Makes a sector copy of the disk in drive 0:.  
 
@@ -237,9 +237,7 @@ DOSIMG is the name of the file containing a DOS image, essentially the first two
 FLAGS only has 2 active bits at the moment and only one of these is of use to end users: 
 
 BIT .. FUNCTION 
-
 7 controls whether einSDein boots automatically 
-
-6 enables serial debugging [likely to change] 
+6 enables serial debugging [likely to change]
 
  
