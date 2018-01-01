@@ -1,4 +1,4 @@
-# einSDein  
+# **einSDein**
 
 SD card interface for Tatung Einstein TC01 computers. 
 
@@ -219,7 +219,8 @@ The best way to see how all this fits together is to look at some of the source 
 
 This file controls how einSDein boots and what disk images are currently loaded. It should contain something like the following: 
 
-```DEFAULT2=DSK/DEFAULT2.DSK 
+```
+DEFAULT2=DSK/DEFAULT2.DSK 
 DEFAULT3=DSK/DEFAULT3.DSK 
 BOOTIMG=BOOT.BIN 
 DOSIMG=DOS250.BIN 
