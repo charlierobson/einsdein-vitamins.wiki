@@ -229,7 +229,7 @@ FLAGS=0x80
 
 Each line contains exactly one key=value pair. All key names are case insensitive. Every pair must be present. There should be no spaces between key and value. 
 
-DEFAULT2 and DEFAULT3 specify which disk images are mounted in drives 2 and 3 respectively. 
+DEFAULT2 and DEFAULT3 specify which disk images are mounted in drives 2 and 3 respectively. These will be updated by using the **MOUNT** command.
 
 BOOTIMG specifies a filename containing code assembled to run at $8000. This is loaded at system reset and is executed before DOS is loaded. It is used to load the modified DOS and return to the system, skipping the MOS’s own boot routine. 
 
