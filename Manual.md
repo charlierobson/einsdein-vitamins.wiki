@@ -58,7 +58,7 @@ If an unknown command is typed at the command prompt then XTALDOS250 (XDOS) will
 
 Additional command programs are supplied which allow file and folder manipulation on the SD card, as well as disk image creation and the movement of files between DOS volumes and the SD card. The Z80 source for the commands is available. 
 
-## COMMAND REFERENCE
+## COMMAND REFERENCE
 
 **LS / CAT** 
 
