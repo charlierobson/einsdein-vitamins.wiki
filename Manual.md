@@ -62,7 +62,7 @@ Additional command programs are supplied which allow file and folder manipulatio
 
 **LS / CAT** 
 
-**LS ([dir])**
+**LS ([dir])**  
 **CAT ([dir])**
 
 List the files in the current working folder or in the optionally specified subfolder [dir] of the SD card’s file system. The listing closely follows the format of the in-built DIR command. A star next to a file name indicates a read-only file. There is presently no way to change this flag from the Einstein, it must be done on a desktop computer.  
@@ -86,22 +86,15 @@ Mount a DSK formatted image [file] as drive [n]. If the mount succeeds then conf
 Changes the current working directory of the SD card. einSDein uses the *nix standard forward slash as a subfolder separator. Commonly understood relative path specifications are available such as: 
 
 CD .. 
-
 CD ../xx 
-
 CD xx/yy 
-
 CD /aa 
 
- 
+**MD**
 
-**MD** 
-
-**MD [dir]** 
+**MD [dir]**
 
 Creates a sub-folder [dir] in the current working folder of the SD card. 
-
- 
 
 **DEL** 
 
@@ -112,35 +105,27 @@ Deletes a file from the SD card’s file system.
 
 **CP** 
 
-**CP [source] [dest]** 
+**CP [source] [dest]**
 
-Duplicates a file on the SD card. 
+Duplicates a file on the SD card.
 
- 
+**RN**
 
-**RN** 
+**RN [old] [new]**
 
-**RN [old] [new]** 
+Renames a file on the SD card.
 
-Renames a file on the SD card. 
+**GET**
 
- 
-
-**GET** 
-
-**GET [file]** 
+**GET [file]**
 
 Copies a file from the SD card to the currently selected floppy drive. 
-
- 
 
 **PUT** 
 
 **PUT [file]** 
 
 Copies a file from the currently selected floppy drive to the SD card. 
-
- 
 
 **RIP** 
 
@@ -151,8 +136,6 @@ Makes a sector copy of the disk in drive 0:.
 Note: This command is in early stage development and requires a ‘donor’ image to be present on the SD card in the working folder, currently BLANK.DSK. It is not changed during the operation, it just needs to be there to act as a template for the sector map metadata. 
 
 ## Information for programmers 
-
- 
 
 ### How einSDein works 
 
@@ -175,8 +158,6 @@ Various status bits may be read from this read-only register. If the interface h
 #### IOP_DETECT $76 
 
 This special-purpose read-only register returns 42 decimal if the interface is present, otherwise you will receive $FF. 
-
- 
 
 ### MCALs 
 
