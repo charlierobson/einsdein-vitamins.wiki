@@ -40,12 +40,13 @@ The specified vector addresses are those used by the MOS. They can be anywhere o
 | 7 | Interrupts disabled | Interrupts enabled |
 
 #### Switch off interrupts for all channels
-`CTCOff:
+```
+CTCOff:
     LD   B,2  
     LD   A,3  
 -:  OUT  (28h),a  
-    OUT  (28h),a  
-    OUT  (28h),a  
-    OUT  (28h),a  
+    OUT  (29h),a  
+    OUT  (2ah),a  
+    OUT  (2bh),a  
     DJNZ {-}  
-`
+```
