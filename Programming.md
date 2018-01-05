@@ -30,14 +30,14 @@ The specified vector addresses are those used by the MOS. They can be anywhere o
 
 | Bit/Value | 0 | 1 |
 |---|---|---|
-| 0 | Set int vector | Set control word |
-| 1 | - | s/w reset |
-| 2 | TC to follow | No TC to follow |
-| 3 | Start when TC received | Start when triggered |
-| 4 | Trigger on falling edge | Trigger on rising edge |
-| 5 | Pre-scaler = 16 | Pre-scaler = 256 |
-| 6 | Timer mode | Counter mode |
 | 7 | Interrupts disabled | Interrupts enabled |
+| 6 | Timer mode | Counter mode |
+| 5 | Pre-scaler = 16 | Pre-scaler = 256 |
+| 4 | Trigger on falling edge | Trigger on rising edge |
+| 3 | Start when TC received | Start when triggered |
+| 2 | TC to follow | No TC to follow |
+| 1 | - | s/w reset |
+| 0 | Set int vector | Set control word |
 
 #### Switch off interrupts for all channels
 ```
