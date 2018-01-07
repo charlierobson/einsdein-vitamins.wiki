@@ -1,3 +1,5 @@
-Welcome to the einsdein-vitamins wiki!
+## Welcome to the einsdein-vitamins wiki.
 
-Check out the documents!
+### Check out the documents!
+
+There is a [fine manual](https://github.com/charlierobson/einsdein-vitamins/wiki/Manual)
