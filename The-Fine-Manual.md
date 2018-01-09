@@ -60,10 +60,9 @@ Additional command programs are supplied which allow file and folder manipulatio
 
 ## COMMAND REFERENCE
 
-**LS / CAT** 
+**LS** 
 
-**LS ([dir])**  
-**CAT ([dir])**
+LS ([dir])
 
 List the files in the current working folder or in the optionally specified subfolder [dir] of the SD card’s file system. The listing closely follows the format of the in-built DIR command. A star next to a file name indicates a read-only file. There is presently no way to change this flag from the Einstein, it must be done on a desktop computer.  
 
@@ -77,13 +76,11 @@ MOUNT [n] [([dir]/)file]
 
 Mount a DSK formatted image [file] as drive [n]. If the mount succeeds then config.ini is updated with the new image filename so that it will be automatically mounted at next boot. 
 
- 
-
 **CD** 
 
 CD [dir]
 
-Changes the current working directory of the SD card. einSDein uses the *nix standard forward slash as a subfolder separator. Commonly understood relative path specifications are available such as: 
+Changes the current working directory of the SD card. einSDein uses the forward slash as a subfolder separator. Commonly understood relative path specifications are available such as: 
 
 CD .. 
 CD ../xx 
@@ -101,7 +98,6 @@ Creates a sub-folder [dir] in the current working folder of the SD card.
 DEL [file]
 
 Deletes a file from the SD card’s file system. 
-
 
 **CP** 
 
