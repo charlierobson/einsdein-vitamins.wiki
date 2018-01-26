@@ -76,7 +76,7 @@ MNT [n] [([dir]/)file]
 
 Mount a DSK formatted image [file] as drive [n]. If the mount succeeds then config.ini is updated with the new image filename so that it will be automatically mounted at next boot. 
 
-Example: To mount BBC BASIC in drive 3 use the following command: 
+Example: To mount BBC BASIC in drive 3 from the disk image BBCBASIC.DSK, which is in the DSK folder, use the following command: 
 ```
 MNT 3 DSK/BBCBASIC.DSK
 ```
