@@ -70,11 +70,16 @@ It is easy to get confused with the built-in DIR command, which shows the conten
 
  
 
-**MOUNT** 
+**MNT** 
 
-MOUNT [n] [([dir]/)file]
+MNT [n] [([dir]/)file]
 
 Mount a DSK formatted image [file] as drive [n]. If the mount succeeds then config.ini is updated with the new image filename so that it will be automatically mounted at next boot. 
+
+Example: To mount BBC BASIC in drive 3 use the following command: 
+```
+MNT 3 DSK/BBCBASIC.DSK
+```
 
 **CD** 
 
@@ -116,6 +121,12 @@ Renames a file on the SD card.
 GET [file]
 
 Copies a file from the SD card to the currently selected floppy drive. 
+
+Example: To copy the file 'DBG.COM' from the SD card to drive 0 use the following command: 
+```
+0:
+GET DBG.COM
+```
 
 **PUT** 
 
