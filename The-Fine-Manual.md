@@ -60,9 +60,10 @@ Additional command programs are supplied which allow file and folder manipulatio
 
 ## COMMAND REFERENCE
 
-**LS** 
+**LS** / **CAT**
 
 LS ([dir])
+CAT ([dir])
 
 List the files in the current working folder or in the optionally specified subfolder [dir] of the SD card’s file system. The listing closely follows the format of the in-built DIR command. A star next to a file name indicates a read-only file. There is presently no way to change this flag from the Einstein, it must be done on a desktop computer.  
 
