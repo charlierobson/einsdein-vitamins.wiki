@@ -36,9 +36,9 @@ Two additional virtual disk drives are made available, 2: and 3:. These drives a
 
 All required files can be downloaded ready to copy onto an SD card. Go to the following page: 
 
-https://github.com/charlierobson/einsdein-vitamins/tree/master/card-image
+https://github.com/charlierobson/einsdein-vitamins
 
-Click the green ‘Clone or download’ button to the right of the page and select the ‘Download zip’ option. Unzip and copy the content of the folder ‘es2-sdcardimage-master’ to your card. 
+Click the green ‘Clone or download’ button to the right of the page and select the ‘Download zip’ option. Copy the content of the folder ‘card-image’ to your card.
 
 At reset the interface will check for the file named config.ini in the file system root. This contains configuration information such as the names of the disk images which will be automatically mounted, whether any pre-boot code is executed, where that code is located and the name of a file containing the DOS code which will be booted at reset or ctrl-break. 
 
