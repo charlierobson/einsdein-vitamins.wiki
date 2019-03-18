@@ -36,7 +36,7 @@ Two additional virtual disk drives are made available, 2: and 3:. These drives a
 
 All required files can be downloaded ready to copy onto an SD card. Go to the following page: 
 
-https://github.com/charlierobson/es2-sdcardimage 
+https://github.com/charlierobson/einsdein-vitamins/tree/master/card-image
 
 Click the green ‘Clone or download’ button to the right of the page and select the ‘Download zip’ option. Unzip and copy the content of the folder ‘es2-sdcardimage-master’ to your card. 
 
