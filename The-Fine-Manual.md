@@ -46,6 +46,9 @@ Standard DOS images hard-wire the boot drive to be drive 0:, and to get around t
 
 Note: at present things go horribly wrong (though nothing fatal) if the DOS file is not present, or badly formatted/corrupt. I’m working on this :D See appendix 0 for further details. 
 
+**NOTE:**
+_The files here are for later model einSDeins, there are some earlier models that have slightly different firmware and require an alternative DOS. Always keep a backup of working system files before checking out new versions. The system is robust so nothing will break permanently but the ability to revert to a working image is desirable should a software mis-match occur._
+
 ### Tricks
 
 Holding the ‘Graph’ key whilst booting will temporarily disable the interface. This is useful if, for example, you wish to boot a floppy. 
