@@ -91,10 +91,10 @@ CD [dir]
 
 Changes the current working directory of the SD card. einSDein uses the forward slash as a subfolder separator. Commonly understood relative path specifications are available such as: 
 
-CD .. 
-CD ../xx 
-CD xx/yy 
-CD /aa 
+CD ..  
+CD ../xx  
+CD xx/yy  
+CD /aa  
 
 **MD**
 
