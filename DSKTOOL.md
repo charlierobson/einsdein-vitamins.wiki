@@ -2,17 +2,16 @@ DSKTOOL is a command line program used to examine, extract files from and insert
 
 It is pre-built for mac and windows, linux users can build from source.
 
-Usage: dsktool COMMAND path-to-dsk-file
+Usage: dsktool [command] path-to-dsk-file
 
-Where command looks like:
-  DIR
-  EXTRACT * (TO path-to-directory)
-  EXTRACT filename (TO path-to-directory)
-  INSERT path-to-file
-  INSERT path-to-directory
+Where command looks like one of:
+* dir
+* extract * (TO path-to-directory)
+* extract filename (TO path-to-directory)
+* insert path-to-file
+* insert path-to-directory
 
 Let's go over these one-by-one.
-
 
 ### DIR
 As you might expect, the dir command yields a list of files on the disk.
