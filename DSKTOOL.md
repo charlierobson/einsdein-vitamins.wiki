@@ -1,0 +1,41 @@
+DSKTOOL is a command line program used to examine, extract files from and insert files into einstein DSK images.
+
+It is pre-built for mac and windows, linux users can build from source.
+
+Usage: dsktool COMMAND path-to-dsk-file
+
+Where command looks like:
+  DIR
+  EXTRACT * (TO path-to-directory)
+  EXTRACT filename (TO path-to-directory)
+  INSERT path-to-file
+  INSERT path-to-directory
+
+Let's go over these one-by-one.
+
+
+### DIR
+As you might expect, the dir command yields a list of files on the disk.
+
+$ ./dsktool dir chuckie.dsk
+
+### EXTRACT
+If you want to pull a file from the disk image, or indeed pull all the files from it, then use one of the following commands.
+
+$ ./dsktool extract chuckie.com chuckie.dsk
+$ ./dsktool extract * path/to/chuckie.dsk
+
+If you want the files to go somewhere else, use the 'to' modifier.
+
+$ ./dsktool extract chuckie.com to ~/emulation/einstein/games ~/emulation/einstein/dsk/chuckie.dsk
+$ ./dsktool extract * to comfiles ~/emulation/einstein/dsk/chuckie.dsk
+
+### INSERT
+This command inserts a file into the image if possible. There are some restrictions on file names. Make sure the files are named according to the 8.3 standard. THISIS.OK  THISISNOT.OK  NEITHER IS.THS. 
+
+$ ./dsktool insert myfile.xyz myspecial.dsk
+
+If the path names a folder, all the files within that folder will be added if possible.
+
+$ ./dsktool insert emu/einy/applications myspecial.dsk
+
