@@ -52,3 +52,5 @@ It is early days and there is very little error checking. Modifications to dsk f
 * error checking
 * filename cleansing
 * rejection of incompatibly named insert files? or just replace?
+* create dsk image from scratch
+  * no need for 'donor' disk for DOS
