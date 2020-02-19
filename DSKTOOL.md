@@ -1,6 +1,6 @@
 DSKTOOL is a command line program used to examine, extract files from and insert files into einstein DSK images.
 
-It is pre-built for [mac](https://github.com/charlierobson/einsdein-vitamins/blob/master/utils/dsktool/dsktool) and windows, linux users can build from [source](https://github.com/charlierobson/einsdein-vitamins/tree/master/utils/dsktool). Ignore the VS stuff, it's plain c++17.
+It is pre-built for [mac](https://github.com/charlierobson/einsdein-vitamins/blob/master/utils/dsktool/dsktool) and [windows](https://github.com/charlierobson/einsdein-vitamins/blob/master/utils/dsktool/dsktool.exe), linux users can build from [source](https://github.com/charlierobson/einsdein-vitamins/tree/master/utils/dsktool). Ignore the VS stuff, it's plain c++17.
 
 Usage: dsktool [command] path-to-dsk-file
 
