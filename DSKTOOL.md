@@ -30,7 +30,7 @@ $ ./dsktool extract chuckie.com to ~/emulation/einstein/games ~/emulation/einste
 $ ./dsktool extract * to comfiles ~/emulation/einstein/dsk/chuckie.dsk
 
 ### insert
-Insert a file into the image if possible. There are some restrictions on file names of files to insert. Make sure the files are named according to the 8.3 standard. THISIS.OK  THISISNOT.OK  NEITHER IS.THS
+Insert a file into the image if possible. There are some restrictions on file names of files to insert. Make sure the files are named according to the 8.3 standard. 'THISIS.OK'  'THISISNOT.OK'  'NEITHER IS.THS'. No checks are made for duplicate file names. Unknown things will happen if multiple files with the same name are present in an image.
 
 $ ./dsktool insert myfile.xyz myspecial.dsk
 
@@ -38,5 +38,10 @@ If the path names a folder, all the files within that folder will be added if po
 
 $ ./dsktool insert emu/einy/applications myspecial.dsk
 
-**Caveat emptor!*
+**Caveat emptor!**
 It is early days and there is very little error checking. Modifications to dsk files are permanent, there is no undo. Work on copies. Proper preparation prevents poor performance. 
+
+**todo**
+* error checking
+* filename cleansing
+* rejection of incompatibly named insert files? or just replace?
