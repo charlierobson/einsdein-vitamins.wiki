@@ -10,6 +10,7 @@ Where command looks like one of:
 * extract filename (to path-to-directory)
 * insert path-to-file
 * insert path-to-directory
+* dumpdos path-to-file
 
 Let's go over these one-by-one.
 
@@ -44,6 +45,8 @@ If the path names a folder, all the files within that folder will be added if po
 ```
 $ ./dsktool insert emu/einy/applications myspecial.dsk
 ```
+### dumpdos
+Dumps the content of the first 2 tracks, 20 sectors, into the named file. This will be useful in future for generating disk images from fresh. For now it enables you to examine the dos, or whatever. It'll be useful sometime when I add the writedos command..!
 
 **Caveat emptor!**
 It is early days and there is very little error checking. Modifications to dsk files are permanent, there is no undo. Work on copies. Proper preparation prevents poor performance. 
