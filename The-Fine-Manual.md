@@ -252,4 +252,12 @@ BIT .. FUNCTION
 7 controls whether einSDein boots automatically  
 6 enables serial debugging [likely to change]
 
- 
+### Troubleshooting
+
+* einSDein is connected but but machine just shows normal boot screen.
+* Screen turns red and hangs.
+* einSDein kind-of works but fails with errors after a while.
+
+The main cause of malfunction is an incompatible SD card - try a different one if possible. Make sure that the required system files are present in the root folder of the SD card.
+
+The next is that the interface is not recognised or isn't handling commands correctly. In this case you should try cleaning the pipe connector. Use alcohol & a cotton bud, or insert remove and re-insert the connector a few times. When doing this please be careful, connectors are always a weak link in any electro-mechanical system.
